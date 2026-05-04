@@ -111,4 +111,6 @@ Pegawai ASN berfungsi sebagai:
 a. pelaksana kebijakan publik;
 b. pelayan publik; dan
 c. perekat dan pemersatu bangsa.
+
+(Dokumen lengkap dapat diunduh melalui tombol unduh)
 `;
